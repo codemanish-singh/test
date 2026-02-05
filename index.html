@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0%;
+        }
+
+        .card {
+            margin: 100px;
+            width: 400px;
+            overflow: hidden;
+            background-color: rgb(247, 244, 244);
+            transition: 0.3s;
+
+
+        }
+
+        .card:hover {
+            box-shadow: 0px 0px 10px gray;
+            /* transition: 0.3s;
+            scale: 1.04; */
+
+
+
+        }
+
+        .card .img_box {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        .card img:hover {
+            /* scale: 1.02; */
+            /* transform: translateY(-10px); */
+            /* transform: rotateY(180deg); */
+        }
+
+        .card_content {
+            margin: 20px;
+        }
+
+        .card p {
+            padding: 8px 0px;
+        }
+
+        .h_div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+
+        }
+
+        .card i {
+            color: gold;
+        }
+
+        .c_footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .Price {
+            font-size: 18px;
+            color: red;
+        }
+
+        .O_Price {
+            font-size: 12px;
+            text-decoration: line-through;
+        }
+
+        .dis {
+            background-color: rgb(175, 248, 175);
+            color: green;
+            padding: 4px 12px;
+        }
+
+        .card {
+            animation: updown 2s infinite linear;
+
+        }
+
+        @keyframes updown {
+            0% {
+                transform: translateY(0);
+
+
+            }
+
+            50% {
+                transform: translateY(-10px);
+
+            }
+
+            100% {
+                transform: translateY(0);
+
+            }
+        }
+
+        .loder {
+            width: 50px;
+            height: 50px;
+            margin: 30px auto;
+            border: 3px solid black;
+            border-top: 3px solid red;
+            border-radius: 100%;
+            animation: loading 2s infinite linear;
+
+        }
+
+        @keyframes loading {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+
+                transform: rotate(360deg);
+            }
+        }
+        }
+    </style>
+</head>
+<!--test card-->
+
+<body>
+
+    <div class="loder"></div>
+    <div class="card">
+        <div class="img_box">
+            <img src="https://codeit.com.np/storage/01KC8D8P0GXMRJZ9V6BVG6AB6X.avif" alt="Quality Assurance">
+
+        </div>
+        <div class="card_content">
+            <div class="h_div">
+                <h3>Quality Assurance</h3>
+                <span>
+                    <i class="fa-solid fa-star"></i> (5)
+                </span>
+            </div>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, quisquam.</p>
+            <div class="c_footer">
+                <div>
+                    <span class="Price">Rs.2,499</span>
+                    <span class="O_Price">Rs.2,5000</span>
+                </div>
+                <span class="dis">Save 90%</span>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
